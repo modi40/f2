@@ -1,0 +1,27 @@
+Create two text files in same folder:
+file1.txt
+file2.txt
+
+6. Add some content inside file1.txt
+
+7. Open terminal or command prompt in that folder
+
+8. Run command:
+node app.js
+
+9. Output:
+Server running at http://localhost:3000
+
+10. Open browser and visit:
+http://localhost:3000
+
+11. Enter:
+First File Name:
+file1.txt
+
+Second File Name:
+file2.txt
+
+12. Click Append
+
+13. Content of file1.txt will be appended into file2.txt
